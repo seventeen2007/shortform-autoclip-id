@@ -1,0 +1,37 @@
+{
+  "_catatan": "Contoh cue sheet. start/end boleh detik (angka) atau 'HH:MM:SS,mmm'. crop_mode: center | left | right | blur_bg. subtitle_style: bold_yellow | clean_white | boxed_dark.",
+  "clips": [
+    {
+      "id": "clip01",
+      "title": "Kenapa konten pendek menang",
+      "start": "00:00:02,000",
+      "end": "00:00:14,500",
+      "crop_mode": "center",
+      "subtitle_style": "bold_yellow"
+    },
+    {
+      "id": "clip02",
+      "title": "Kesalahan pemula saat editing",
+      "start": 16,
+      "end": 29,
+      "crop_mode": "blur_bg",
+      "subtitle_style": "boxed_dark"
+    },
+    {
+      "id": "clip03",
+      "title": "Tips subtitle yang mudah dibaca",
+      "start": "00:00:30",
+      "end": "00:00:44",
+      "crop_mode": "left",
+      "subtitle_style": "clean_white"
+    },
+    {
+      "id": "clip04",
+      "title": "Rahasia konsisten upload",
+      "start": "00:00:45,000",
+      "end": "00:00:58,000",
+      "crop_mode": "right",
+      "subtitle_style": "bold_yellow"
+    }
+  ]
+}
